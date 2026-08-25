@@ -1,0 +1,3 @@
+When I started cadence, I was very fascinated with alpha evolve and wanted to implement in on my own. In order to sound cool and see if I have what it takes to implement it from scratch, I picked up TSP problem and just let my curiosity take it from there.
+
+It is recommended to always go back to problems you solved before to make things better, and that I what I'm trying to do with cadence. My aim is to make it into a general purpose problem solver. More details will follow.
